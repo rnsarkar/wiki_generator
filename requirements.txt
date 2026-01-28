@@ -1,0 +1,18 @@
+# Web Framework
+flask==3.0.0
+
+# OpenAI for content generation
+openai==1.12.0
+
+# HTTP requests for Confluence API
+requests==2.31.0
+
+# Environment variables
+python-dotenv==1.0.0
+
+# File processing
+python-docx==1.1.0
+PyPDF2==3.0.1
+
+# For Vercel deployment later
+gunicorn==21.2.0
